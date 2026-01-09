@@ -1,0 +1,105 @@
+# Root-level gitignore for Outvier Platform
+
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+env/
+venv/
+*/env/
+*/venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+*.env
+
+# Build outputs
+build/
+dist/
+*/build/
+*/dist/
+
+# Logs
+*.log
+logs/
+*/logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+db.sqlite3
+
+# Static files
+staticfiles/
+static/
+media/
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Icon?
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# Coverage reports
+coverage/
+.coverage
+*.cover
+htmlcov/
+
+# Cache directories
+.cache/
+.npm/
+.yarn/
+.metro-cache/
+
+# Expo
+.expo/
+expo-env.d.ts
+
+# Docker
+.dockerignore
+
+# AWS
+.aws/
+
+# Certificates and keys
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
